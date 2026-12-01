@@ -1,1 +1,0 @@
-import{r as e,t}from"./index-B0NkKfR3.js";var n=e();function r(){return(0,n.jsx)(t,{kind:`unavailable`})}export{r as PricingPage};
