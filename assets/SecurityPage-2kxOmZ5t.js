@@ -1,1 +1,0 @@
-import{r as e,t}from"./index-Bxo5C2Ih.js";var n=e();function r(){return(0,n.jsx)(t,{kind:`security`})}export{r as SecurityPage};
